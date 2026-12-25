@@ -6,6 +6,8 @@ Consider a physical configuration identified by humans as a mountain, a printed 
 
 All four exist within reality. Each has a particular constitution, participates in particular processes and may enter into relationships with the others.
 
+The existence and constitution of the human and the fly are already implicated in any actual observation or interaction they perform. This condition is not introduced by selecting an observer or a descriptive framework. It is easily overlooked precisely because every actual selection and investigation already participates in it.
+
 A printed map consists of its material, patterns and organization. The mountain consists of its own physical configuration and processes. A correspondence between printed contour patterns and measured elevation is a particular relationship involving the artifact, terrain, measurements and conventions. The printed artifact is not a container of the mountain itself. It may physically be situated on the terrain, and even contain material obtained from it, but those are additional physical relationships, distinct from the representational correspondence.
 
 Calling the artifact a map of a mountain expresses this established representational relationship. It does not derive solely from the intrinsic physical properties of the paper considered in isolation.
@@ -56,7 +58,7 @@ Usefulness, accuracy, sufficiency, and correctness can be established with respe
 
 ## 6. The description participates in what it describes
 
-This document is constituted through language, concepts, digital representations and the systems participating in its creation, storage and interpretation. Its distinctions concern particular relationships and do not determine what reality constitutes.
+This document is constituted through language, concepts, digital representations and the systems participating in its creation, storage and interpretation. Its distinctions concern particular relationships and do not determine what reality constitutes. Its actual formulation, interpretation or rejection already entails existence; this does not independently establish the accuracy of its particular descriptions.
 
 The map does not replace the mountain. The simulation does not replace the organism. The concept does not replace the physical configuration. Each exists in its respective constitution and may enter into particular correspondences, transformations and interactions with the others.
 

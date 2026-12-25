@@ -4,6 +4,8 @@
 
 Something exists or occurs in reality. A statement that it exists is another occurrence: a description formed, expressed or recorded through particular structures and processes.
 
+An observer must exist for observation to occur. The actual occurrence of a description, distinction or investigation already entails existence. This is an ordinarily implicit condition, not an instruction to select existence as an investigative starting point. An actual occurrence without anything constituting it is contradictory under the meanings employed here. This does not establish the constitution of every occurrence or the existence of a proposed referent.
+
 The existence of a physical configuration does not depend on how it is labeled by a human. The label, the human's conceptual organization and the physical configuration can all exist, and particular relationships can be established between them. The existence of a label alone does not establish the existence or properties of its proposed referent.
 
 Here, reality refers to what actually exists or occurs, including the processes by which descriptions are formed. This is not a specification of a complete global state, a set of every possible configuration, or a particular metaphysical model. Giving reality a name does not specify everything that constitutes it.
@@ -56,7 +58,7 @@ For instance, a deterministic mathematical map f on a declared domain X establis
 
 A distinction, a boundary, a formal operation and an equivalence relation need not be identical for all to be describable within their actual constitution and context.
 
-Research, diagnosis, evaluation and validation are also activities constituted through particular structures, purposes, criteria and operations. They can establish relationships concerning what exists. They are not the general condition that gives existence its meaning.
+Research, diagnosis, evaluation and validation are also activities constituted through particular structures, purposes, criteria and operations. They can establish relationships concerning what exists. Their actual occurrence already entails existence; they do not establish existence as a general condition through their evaluation.
 
 The more specific accounts in [Structural Boundedness](https://github.com/muritane/structural-boundedness) and [The Equivalence Class Constraint](https://github.com/muritane/equivalence-class-constraint) are retained as related descriptions.
 
