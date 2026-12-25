@@ -20,6 +20,14 @@ A hypothetical configuration and the activity of hypothesizing it are distinguis
 
 The distinction between what exists and what is established about it is fundamental. A geological formation, a human, a fly, a printed map and the processes connecting them all participate in reality. Their identities, properties and relationships can be described to the extent that these have been established.
 
+## Actuality, contingency and requirements
+
+The actuality of a condition does not establish its necessity, permanence or desirability. An available element need not participate in a particular operation. A requirement imposed through an implementation can have actual consequences without being intrinsic to the operation it regulates.
+
+A selection can be arbitrary with respect to one relationship while being useful or consequential with respect to another. Recognizing an evaluation does not entail adopting its criterion or orientation. Agreement with a description is not a condition of actuality.
+
+These distinctions do not prescribe simplicity, neutrality, abundance or the removal of constraints. They leave the necessity, relevance and consequences of particular configurations open to establishment.
+
 ## Physical descriptions
 
 Physical laws describe particular established relationships concerning reality. The second law of thermodynamics concerns entropy and its changes; the first concerns energy conservation and exchange. Neither establishes that an isolated system contains no energy, nor that every conceivable existence requires a strictly positive quantity of energy.
@@ -51,6 +59,8 @@ Boundaries, membership, equivalence, measurement, correspondence, comparison, co
 
 - [Existence and constitution](docs/existence-and-constitution.md) — reality, properties, identified structures, boundaries, comparisons and transformations.
 - [Relationships and interpretation](docs/relationships-and-interpretation.md) — the mountain, map, human and fly; observation, communication, learning, simulation and created relationships.
+
+- [Actuality, contingency and requirements](docs/actuality-contingency-and-requirements.md) — necessity, optionality, arbitrariness, imposed dependencies, evaluation and applicability independent of agreement.
 
 ## Relationship to earlier descriptions
 
